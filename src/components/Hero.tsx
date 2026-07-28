@@ -16,7 +16,7 @@ const item = {
 
 const SOCIALS = [
     { icon: <FiGithub size={20} />, href: 'https://github.com/nizomnasullayev', label: 'GitHub' },
-    { icon: <FiLinkedin size={20} />, href: 'https://www.linkedin.com/in/nizom-nasullayev-1356693ba/', label: 'LinkedIn' }
+    { icon: <FiLinkedin size={20} />, href: 'https://www.linkedin.com/in/nizomjon-nasullayev-1356693ba/', label: 'LinkedIn' }
 ]
 
 export default function Hero() {
